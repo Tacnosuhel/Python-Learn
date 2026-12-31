@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.py[cod]
+.mypy_cache/
+
+# Virtual environment
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Ignore Jupyter notebooks
+*.ipynb
+
+# Environment variables
+.env
