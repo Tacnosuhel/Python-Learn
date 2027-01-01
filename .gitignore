@@ -12,6 +12,7 @@ venv/
 
 # Ignore Jupyter notebooks
 *.ipynb
+*.docs
 
 # Environment variables
 .env
